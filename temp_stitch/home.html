@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ZUFSY - Campus Marketplace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFC83D",
+                        "secondary": "#4DA3FF",
+                        "accent": "#FF6B6B",
+                        "charcoal": "#1F2933",
+                        "background-light": "#F6F7F9",
+                        "background-dark": "#0d0514",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }</script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-charcoal dark:text-slate-100 min-h-screen">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center p-4 justify-between max-w-2xl mx-auto">
+<div class="flex size-10 shrink-0 items-center justify-center text-charcoal">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</div>
+<h1 class="text-xl font-bold leading-tight tracking-tight flex-1 text-center text-charcoal">ZUFSY</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-primary/5 hover:bg-primary/10 transition-colors text-charcoal">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<div class="px-4 pb-4 max-w-2xl mx-auto">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-xl h-12 bg-white dark:bg-slate-800 shadow-sm border border-primary/5">
+<div class="text-primary/60 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full border-none bg-transparent focus:ring-0 text-base font-normal placeholder:text-slate-400" placeholder="Search for items on campus..." value=""/>
+</div>
+</label>
+</div>
+</header>
+<main class="max-w-2xl mx-auto pb-24">
+<div class="flex gap-3 p-4 overflow-x-auto hide-scrollbar">
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full text-white px-5 shadow-sm bg-[#FFC83D] text-charcoal">
+<span class="text-sm font-semibold">All</span>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-primary/10 px-5 shadow-sm">
+<span class="material-symbols-outlined text-lg text-charcoal">devices</span>
+<p class="text-slate-700 dark:text-slate-200 text-sm font-medium">Electronics</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-primary/10 px-5 shadow-sm">
+<span class="material-symbols-outlined text-lg text-charcoal">book</span>
+<p class="text-slate-700 dark:text-slate-200 text-sm font-medium">Books</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-primary/10 px-5 shadow-sm">
+<span class="material-symbols-outlined text-lg text-charcoal">apparel</span>
+<p class="text-slate-700 dark:text-slate-200 text-sm font-medium">Fashion</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-primary/10 px-5 shadow-sm">
+<span class="material-symbols-outlined text-lg text-charcoal">bed</span>
+<p class="text-slate-700 dark:text-slate-200 text-sm font-medium">Dorm</p>
+</div>
+</div>
+<div class="px-4 py-2">
+<div class="relative h-44 rounded-xl overflow-hidden shadow-md">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-primary/40 mix-blend-multiply"></div>
+<img class="w-full h-full object-cover" data-alt="Students studying together on a sunny campus lawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ5_UXqev42wkjGfkwrKoefQvc-3PSRvK3u_mw94Y1V2CIdfWhbYX-Fl5UcF_v-tkXgRpd5txt7AdH90HvttxGfkMbcY3OhZc8XFK-TRW7bCCADtn5gTZ7tSQ9kCuCiJrhEd4AtfOUmccGnhVCP3MlgvrLDTkL3ypcasj9Ce2YBJNIJDGOHRm5AMRuVFyersXb18SJgZcA5VMawmrlsHstHmWLWb1wtqE8OXMetVyls8TGJFibp46QVKZVFIET8PGJB6DnpMsf2a0i"/>
+<div class="absolute inset-0 p-6 flex flex-col justify-end">
+<p class="text-white/80 text-sm font-medium uppercase tracking-wider">Limited Time</p>
+<h2 class="text-white text-2xl font-bold leading-tight text-charcoal">Campus Deals</h2>
+<p class="text-white/90 text-sm">Save up to 40% on dorm essentials this week.</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 p-4">
+<div class="bg-white dark:bg-slate-800 rounded-lg overflow-hidden shadow-sm border border-primary/5 flex flex-col">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="Modern silver laptop on a clean wooden desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6_LXTNgaD_Fvzdwz3YmbK4KaxXG-1BlbfJQ0nobZEicSZJdGjR3szV9ukUANxXjkX8-sZHPB334wbjkKuw4WndA_EEVBqK4up-IP1DMVUd3AV1r_w2yYT6XN9kROQwqkPZFQjXzjU6Gh_bzuSCtgRbjly4ZTydAxA8s105Ow3mObyvhjcVDMPsa83jcK2K4Fd_rExS3lMZJYk55Y_8emFJoFZr8vTL0xt7LQBJqCbsRXuFgqnXo9R_XWAv56vNk96UefZ0nstqlJr"/>
+<span class="absolute top-2 right-2 bg-white/90 backdrop-blur-sm p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[#FF6B6B] text-sm">favorite</span>
+</span>
+</div>
+<div class="p-3">
+<h3 class="font-semibold text-sm line-clamp-1">MacBook Air M1</h3>
+<p class="font-bold text-lg mt-1 text-charcoal">$650</p>
+<div class="flex items-center gap-1 mt-1 text-[10px] text-slate-500 font-medium">
+<span class="px-1.5 py-0.5 rounded text-charcoal bg-primary/20">Like New</span>
+<span>• 0.5 km away</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-lg overflow-hidden shadow-sm border border-primary/5 flex flex-col">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="Black mountain bike standing in a park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS9sNXKiivtKH57_l6pW3avKwYfTRFjz9v089R6ABaHfUCAjT4f8OmlcJu54WDJE5u6mnXqppKbSDyi65BCJnSWHmJXrWS25rib_lQxXIMiVhDjAuZVGcVrmmS1c3nL_knD5kpLrBjh1GUAuO3IIaJL4x8VB4gJ17x-3cyqO_D_UQfcQ_crMd6iCVNRe5cFdq5Wq1ZlWx5kLKWS5owO22WH882Scvata0DPpS9dKxaC7FsvVwqFhbW0wvKcIKM2qwUt7Co3HBVunhr"/>
+<span class="absolute top-2 right-2 bg-white/90 backdrop-blur-sm p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[#FF6B6B] text-sm">favorite</span>
+</span>
+</div>
+<div class="p-3">
+<h3 class="font-semibold text-sm line-clamp-1">Campus Commuter Bike</h3>
+<p class="font-bold text-lg mt-1 text-charcoal">$120</p>
+<div class="flex items-center gap-1 mt-1 text-[10px] text-slate-500 font-medium">
+<span class="px-1.5 py-0.5 rounded text-charcoal bg-primary/20">Used</span>
+<span>• 1.2 km away</span>
+</div>
+</div>
+</div>
+<div class="col-span-2 my-2"><div class="bg-secondary/10 border border-secondary/10 rounded-xl p-4 flex items-center gap-4">
+<div class="size-16 rounded-lg bg-secondary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-3xl">restaurant</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<span class="text-[10px] font-bold text-secondary uppercase bg-secondary/10 px-2 py-0.5 rounded-full">Promoted</span>
+</div>
+<h4 class="font-bold text-charcoal dark:text-slate-100">Campus Coffee Co.</h4>
+<p class="text-xs text-slate-600 dark:text-slate-400">Student discount: Buy 1 get 1 free today!</p>
+</div>
+<button class="bg-primary text-charcoal text-xs font-bold px-4 py-2 rounded-lg shadow-sm">Claim</button>
+</div></div>
+<div class="bg-white dark:bg-slate-800 rounded-lg overflow-hidden shadow-sm border border-primary/5 flex flex-col">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="Stack of educational textbooks on a table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA45_AYC10sZxPpzWVzAyBmUqzY6CLBAJpLnHmbKrPQhL6sa5HxOYJoI3o9astzeuq5FVRzNBC43iCjzrAcQT2IJaD1sVLhBermLZQVmH8uU1Jy2NfbTvaW4qTsXodK6aLRVg8henZ0uUx4Hhsq0aEAOplYtbgEe67XEkquN4vsUJFQg_rE_8SFerfq67PIEYgCSC4yAUOOC4yquYvWkEOSbY3AJtDECzpSVUYFh1g_wO3uohzcXlT_o-XbtPRu8TDPqZvckNNB9IZ_"/>
+<span class="absolute top-2 right-2 bg-white/90 backdrop-blur-sm p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[#FF6B6B] text-sm">favorite</span>
+</span>
+</div>
+<div class="p-3">
+<h3 class="font-semibold text-sm line-clamp-1">Intro to Psychology</h3>
+<p class="font-bold text-lg mt-1 text-charcoal">$45</p>
+<div class="flex items-center gap-1 mt-1 text-[10px] text-slate-500 font-medium">
+<span class="px-1.5 py-0.5 rounded text-charcoal bg-primary/20">Good</span>
+<span>• 0.2 km away</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-lg overflow-hidden shadow-sm border border-primary/5 flex flex-col">
+<div class="aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="Dorm room string lights and cozy decor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIhZnjXyur9n15180Dhk8F-Re_2-sum6pmY6GChb_IwWSi0DIbtn9KlTVxvuQGs02hrirIbuNMCKmc9O6yYXU42Xg77wf51WK3-kdKZa-n18c3L-d9sFShlkCLvQceUam9tr3Q-Zva2-UNHXvmKzliE1RM9dZ9bczUl5j-evBV3zTBUzukBW6OgprlFUed8Wyr6eCnINiW-6mD_IW0RKNJtm8E2A8CrIlsOoo-3ckdPPogmdl2w14y76EHDGeuXMUTnHzv4WLDskNG"/>
+<span class="absolute top-2 right-2 bg-white/90 backdrop-blur-sm p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[#FF6B6B] text-sm">favorite</span>
+</span>
+</div>
+<div class="p-3">
+<h3 class="font-semibold text-sm line-clamp-1">Warm Dorm LED Lights</h3>
+<p class="font-bold text-lg mt-1 text-charcoal">$15</p>
+<div class="flex items-center gap-1 mt-1 text-[10px] text-slate-500 font-medium">
+<span class="px-1.5 py-0.5 rounded text-charcoal bg-primary/20">New</span>
+<span>• 0.8 km away</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full max-w-2xl left-1/2 -translate-x-1/2 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-t border-primary/10 px-4 pb-6 pt-2 z-50">
+<div class="flex items-center justify-around">
+<a class="flex flex-col items-center gap-1 text-charcoal" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">home</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Chat</p>
+</a>
+<a class="flex flex-col items-center justify-center -mt-8" href="#">
+<div class="size-14 rounded-full flex items-center justify-center text-white shadow-lg shadow-primary/40 ring-4 ring-background-light dark:ring-background-dark bg-[#FFC83D] text-charcoal">
+<span class="material-symbols-outlined text-3xl">add</span>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-wider mt-1 text-charcoal">Sell</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Saved</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account | Zufsy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FFD700;
+            --background: #000000;
+            --surface: #121212;
+            --text: #ffffff;
+            --text-muted: #a0a0a0;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background-color: var(--surface);
+            padding: 40px;
+            border-radius: 24px;
+            max-width: 500px;
+            width: 100%;
+            border: 1px solid #333;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        h1 { font-weight: 800; font-size: 28px; margin-bottom: 16px; color: var(--primary); }
+        p { color: var(--text-muted); line-height: 1.6; margin-bottom: 24px; }
+        .steps { text-align: left; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 16px; margin-bottom: 24px; }
+        .steps h2 { font-size: 16px; margin-bottom: 12px; }
+        .steps ol { padding-left: 20px; margin: 0; color: var(--text-muted); font-size: 14px; }
+        .steps li { margin-bottom: 8px; }
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: black;
+            padding: 14px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: transform 0.2s;
+        }
+        .btn:hover { transform: scale(1.02); }
+        .footer { margin-top: 24px; font-size: 12px; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Account Deletion</h1>
+        <p>We're sorry to see you go. If you delete your Zufsy account, all your listings, chats, and saved items will be permanently removed.</p>
+        
+        <div class="steps">
+            <h2>How to delete your account:</h2>
+            <ol>
+                <li>Open the <b>Zufsy App</b> on your device.</li>
+                <li>Go to the <b>Profile</b> tab.</li>
+                <li>Tap on <b>Edit Profile</b> or <b>Settings</b>.</li>
+                <li>Scroll to the bottom and select <b>"Delete Account"</b>.</li>
+                <li>Confirm your request to finalize deletion.</li>
+            </ol>
+        </div>
+
+        <p style="font-size: 14px;">Alternatively, you can request manual deletion by emailing our support team.</p>
+        <a href="mailto:support@zufsy.com?subject=Account Deletion Request" class="btn">Email Support</a>
+        
+        <div class="footer">
+            &copy; 2026 Zufsy. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>

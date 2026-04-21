@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFC83D",
+                        "background-light": "#ffffff",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .comic-border {
+            border: 3px solid #121212;
+        }
+        .comic-shadow {
+            box-shadow: 6px 6px 0px 0px #121212;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#121212] font-display">
+<div class="relative flex h-screen w-full flex-col bg-background-light overflow-hidden">
+<!-- Top App Bar / Logo -->
+<div class="flex items-center bg-background-light p-6 justify-between">
+<div class="flex items-center gap-2">
+<img alt="ZUFSY logo" class="h-10 w-auto" data-alt="ZUFSY minimalist modern logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC98l5KUOU95hV7FkwYJZffoVe-173OjvcwDP-9sNLFlfZ4RXtf_TodG6s6XQRKCBZZsHhsYb8Jkz2VwgT9TAdfBllWfVnH4E9rq57cb3pYvcwAUqtt5eyZdfCnyCHneWXAin9WPmQklj9KXvX-Q2LaEGBaUGa6xtLKd7gEV8U8RIWnZ3h2Gj29IxSrfUwf-tedNBphPtvX2LPrQrODujrE5mIbjI6qcKOPbF1hX2cn2bigulQ1PzZ0oTC6eQyrYtaxc4GOMkAynB06"/>
+<span class="text-[#121212] text-2xl font-extrabold tracking-tighter">ZUFSY</span>
+</div>
+<button class="text-[#121212] font-bold text-sm uppercase tracking-widest hover:underline">Skip</button>
+</div>
+<!-- Illustration Area -->
+<div class="flex-1 flex flex-col items-center justify-center px-6">
+<div class="relative w-full aspect-square max-w-md">
+<!-- Comic Book Style Frame -->
+<div class="absolute inset-0 bg-primary/10 rounded-xl comic-border -rotate-2"></div>
+<div class="absolute inset-0 bg-white rounded-xl comic-border rotate-1 overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Comic style illustration of a happy student on campus with a new gadget" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7gRh1RS_-ApQBj0Jey6lzi3qrJxW7g_NOeNI9r2H1zQ8kauZF6aik0G2UdWmjYORrjwWp3X9WXN0yoZotj3QZf5ub8jMwJW8Qq2PQoBLOxK7FQjDcTHF7MxY9of9JgVxJI0jyQtqUTR-cMxuE2-Rd26kkBNJq4J8adcmsHWTVBdZel4-Arbq7o1GrO00XsOzgYoBU6uSau2N2mh4kdQLOEsrwLZHJUg2i2yMBCGMsJ51qv7MyG_-Se2xSUxlSqJNuLD2diqJzrcZB");'>
+</div>
+</div>
+<!-- Dynamic Accent Shape -->
+<div class="absolute -top-4 -right-4 bg-primary text-[#121212] comic-border px-4 py-2 font-black text-xl comic-shadow transform rotate-12">
+                    BARGAIN!
+                </div>
+</div>
+</div>
+<!-- Content Area -->
+<div class="flex flex-col items-center px-8 pb-12 pt-8 text-center bg-white rounded-t-[3rem] shadow-[0_-10px_40px_rgba(0,0,0,0.05)]">
+<h1 class="text-[#121212] tracking-tighter text-4xl font-extrabold leading-tight mb-4">
+                Buy second-hand <br/> items <span class="bg-primary px-2">easily</span>
+</h1>
+<p class="text-[#121212]/70 text-lg font-medium leading-relaxed max-w-xs mx-auto mb-8">
+                Find great deals on books, electronics, and more right on your campus.
+            </p>
+<!-- Pagination Dots -->
+<div class="flex flex-row items-center justify-center gap-3 mb-10">
+<div class="h-3 w-8 rounded-full bg-[#121212]"></div>
+<div class="h-3 w-3 rounded-full bg-[#121212]/20"></div>
+<div class="h-3 w-3 rounded-full bg-[#121212]/20"></div>
+</div>
+<!-- Action Button -->
+<button class="w-full max-w-sm bg-primary text-[#121212] font-black py-5 px-8 rounded-2xl comic-border comic-shadow flex items-center justify-center gap-3 active:translate-y-1 active:translate-x-1 active:shadow-none transition-all duration-75 text-xl">
+<span>Next</span>
+<span class="material-symbols-outlined font-black">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ZUFSY - Select Your Campus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#FFC83D",
+                "secondary": "#4DA3FF",
+                "charcoal": "#1F2933",
+                "background-light": "#F6F7F9",
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }</script>
+<style>
+        .gradient-mesh {
+            background-color: #F6F7F9;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(255, 200, 61, 0.1) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(77, 163, 255, 0.1) 0px, transparent 50%);
+        }
+        .btn-gradient {
+            background: #FFC83D;
+        }
+    </style>
+</head>
+<body class="font-display dark:bg-slate-900 text-charcoal dark:text-slate-100 min-h-screen bg-[#F6F7F9]">
+<div class="relative flex h-screen w-full flex-col gradient-mesh overflow-hidden">
+<!-- Header / Navigation -->
+<div class="flex items-center p-4 justify-between">
+<button class="flex size-10 items-center justify-center rounded-full bg-white/50 hover:bg-white transition-colors shadow-sm dark:bg-white/10">
+<span class="material-symbols-outlined text-charcoal">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<div class="size-8 rounded-lg bg-primary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white text-sm">school</span>
+</div>
+<span class="font-extrabold text-xl tracking-tighter text-charcoal">ZUFSY</span>
+</div>
+<div class="size-10"></div> <!-- Spacer for centering -->
+</div>
+<div class="flex flex-col items-center justify-center px-6 pt-12 pb-8 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-charcoal text-xs font-bold uppercase tracking-wider mb-6">
+<span class="material-symbols-outlined text-sm">near_me</span>
+                Connect with Campus
+            </div>
+<h1 class="text-charcoal dark:text-slate-100 tracking-tight text-4xl font-extrabold leading-tight mb-4">
+                Where are you <br/><span class="btn-gradient text-charcoal">studying?</span>
+</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-medium max-w-[280px]">
+                Join your campus community to see what's happening nearby.
+            </p>
+</div>
+<div class="px-6 flex flex-col gap-6 mt-4 max-w-md mx-auto w-full">
+<!-- Search Field -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+</div>
+<input class="w-full h-14 pl-12 pr-4 rounded-xl border-none bg-white dark:bg-background-dark/50 shadow-md focus:ring-2 focus:ring-primary/50 text-slate-900 dark:text-slate-100 placeholder-slate-400 transition-all" placeholder="Search for your campus..." type="text"/>
+</div>
+<!-- Primary Action -->
+<button class="btn-gradient w-full h-14 rounded-xl flex items-center justify-center gap-3 text-charcoal font-bold text-lg shadow-xl shadow-primary/20 hover:opacity-90 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined">my_location</span>
+<span>Use Current Location</span>
+</button>
+<!-- Divider -->
+<div class="flex items-center gap-4 px-2">
+<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-700"></div>
+<span class="text-slate-400 font-bold text-xs tracking-widest uppercase">Popular Locations</span>
+<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-700"></div>
+</div>
+<!-- Campus List Suggestions -->
+<div class="grid grid-cols-1 gap-3 overflow-y-auto max-h-[30vh] pb-8 pr-1">
+<button class="flex items-center gap-4 p-4 rounded-xl bg-white/60 dark:bg-white/5 border border-white/40 dark:border-white/10 hover:bg-white transition-all shadow-sm">
+<div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-charcoal">apartment</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-bold text-slate-800 dark:text-slate-200">Stanford University</span>
+<span class="text-xs text-slate-500">Palo Alto, California</span>
+</div>
+</button>
+<button class="flex items-center gap-4 p-4 rounded-xl bg-white/60 dark:bg-white/5 border border-white/40 dark:border-white/10 hover:bg-white transition-all shadow-sm">
+<div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-charcoal">apartment</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-bold text-slate-800 dark:text-slate-200">MIT</span>
+<span class="text-xs text-slate-500">Cambridge, Massachusetts</span>
+</div>
+</button>
+<button class="flex items-center gap-4 p-4 rounded-xl bg-white/60 dark:bg-white/5 border border-white/40 dark:border-white/10 hover:bg-white transition-all shadow-sm">
+<div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-charcoal">apartment</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-bold text-slate-800 dark:text-slate-200">NYU</span>
+<span class="text-xs text-slate-500">New York, New York</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Map Preview (Aesthetic element) -->
+<div class="absolute bottom-[-100px] left-0 right-0 h-[300px] opacity-20 pointer-events-none">
+<div class="w-full h-full bg-slate-300 overflow-hidden rounded-t-[100px]">
+<img alt="Simplified city map background" class="w-full h-full object-cover grayscale opacity-50" data-alt="Abstract minimalist map showing city blocks" data-location="Global Campus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv9DfHY82iROf34suISgKFW8Pyp6r3pt17BADWdiAoZKLs6-vHEyoLguPK7TZCh4c9K1UYyStJOBVujm8oqaF8kTwF4yulJuYKpNRPq1xZL6KFCz7EaGRvGb3j_JrSpAX2DnQV7F78K9XqZRjnCri-iVspc8Q2Bk1X1f3vznGSsslK5z23pQVnGeW5TCEk1vfF--E4XQz5Pmn25p7WVLqtK8DFV58pfTMtqDxXqAoJe-EMVJ2QCWB1ap9KDQhIRGp5ETUOiX55Yog3"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-light dark:from-background-dark via-transparent"></div>
+</div>
+<!-- Footer Help -->
+<div class="mt-auto p-6 text-center z-10">
+<p class="text-slate-400 text-sm font-medium">
+                Can't find your campus? 
+                <a class="text-secondary font-bold hover:underline" href="#">Add it now</a>
+</p>
+</div>
+</div>
+</body></html>
